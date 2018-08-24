@@ -13,23 +13,21 @@ After signing up, He/She searches for a tutor, either by name (e.g 'Robert Loggi
 ​
 # Technical
 ## Models
-USER Model: User model will have first, last, school, username, password, email, tutor (t/f), classes (an array to hold all the classes the tutor can teach). 
-Review Model: The review model will have a body. 
-Tutor Model:
-​
+USER Model: User model will have first name, last name, school, username, password, email, phone, isTutor (t/f), classes (an array to hold all the classes the tutor can teach), price, imageURl, upVotes, downVotes, votesTotal. 
+Review Model: The review model will have a body, and a tutorId. 
+
 ## Views
 [What custom views do we need to create? Include pictures of your prototypes/sketches!]
-Landing Page (index.hbs), Signup page (users/new.hbs), Login page (login.hbs), Tutors index (tutors/index.hbs), Tutors show (tutors/show.hbs), Reviews index (review/index.hbs), Add Review (review/new.hbs). 
+Landing Page (index.hbs), Signup page (users/new.hbs), Login page (login.hbs), Tutors index page (users/index.hbs), Tutors show page (users/show.hbs), Tutor/User new page (users/new.hbs), Tutor/User edit page (users/edit.hbs), Tutor/User profile page (users/profile.hbs), Reviews index page (review/index.hbs), Review new page (review/new.hbs). 
 
-![login.hbs](login.jpg)
 ## Routes
 [What routes will we need? What will they do?]
-Landing page (index.js), tutors.js (show, index, new, create, update, edit, delete?), users.js (Index, new, create, delete?), reviews.js (index, new, create, edit, update delete)
+Landing page (index.js), users.js (show, index, new, create, update, edit, delete), reviews.js (new, create, show)
 ​
 ​
 ## Other
 [Any other frameworks / things we will need? Helpers? Services?]
-Hopefully 1 or 2 Api's to help me sort people into schools and classes. Bootstrap and possibly Jquery.
+Hopefully 1 or 2 Api's to help me sort people into schools and classes. Bootstrap, jquery, typer.js, aws s3, 
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
